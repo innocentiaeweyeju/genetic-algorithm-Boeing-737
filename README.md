@@ -1,4 +1,4 @@
-# Genetic Algorithm for Wing Manufacturing Optimization
+# Genetic Algorithm for Aircraft Wing Manufacturing Optimization
 
 ## Project Breakdown
 
